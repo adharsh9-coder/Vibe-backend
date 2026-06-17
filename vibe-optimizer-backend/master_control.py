@@ -17,7 +17,7 @@ print("👑 Initializing Vibe Core Engine: Master Controller...")
 # ==========================================
 load_dotenv()
 supabase: Client = create_client(os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_KEY"))
-DRIVE_FOLDER = r"G:\My Drive\Product_images_storage"
+DRIVE_FOLDER = r"C:\Users\adars\Documents\AI backend latest\Vibe_core_engine_repo\vibe-optimizer-backend\Product_Images"
 
 # Output Folder Configuration
 OUTPUT_DIR = "Test_outputs"

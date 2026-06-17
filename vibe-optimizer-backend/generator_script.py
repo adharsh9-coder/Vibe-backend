@@ -23,11 +23,11 @@ client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 MODEL_ID = "llama-3.1-8b-instant"
 
 # File Paths
-DRIVE_FOLDER = r"G:\My Drive\Product_images_storage"
-COMFY_ROOT = r"C:\COMFYUI\ComfyUI_windows_portable\ComfyUI"
-BG_LIBRARY_PATH = r"G:\My Drive\IG_FYP\A1502\Background_Library"
-WORKFLOW_FILE = r"C:\Users\91876\OneDrive\Documents\FYP Report\Vibe_core_engine\workflow\API_Ad_fimg_workflow.json"
-CUSTOM_OUTPUT_DIR = r"C:\Users\91876\OneDrive\Documents\FYP Report\Vibe_core_engine\Ad_output_imgs"
+DRIVE_FOLDER = r"C:\Users\adars\Documents\AI backend latest\Vibe_core_engine_repo\vibe-optimizer-backend\Product_Images"
+COMFY_ROOT = r"C:\Comfyui\ComfyUI_windows_portable\ComfyUI_windows_portable\ComfyUI"
+BG_LIBRARY_PATH = r"G:\.shortcut-targets-by-id\1ixd9wUYuLfSdbnwRm1pIvFnJiw3MpgI3\Background_Library"
+WORKFLOW_FILE = r"C:\Users\adars\Documents\AI backend latest\Vibe_core_engine_repo\workflow\API_Ad_fimg_workflow.json"
+CUSTOM_OUTPUT_DIR = r"C:\Users\adars\Documents\AI backend latest\Vibe_core_engine_repo\vibe-optimizer-backend\Ad_output_imgs"
 
 os.makedirs(CUSTOM_OUTPUT_DIR, exist_ok=True)
 
