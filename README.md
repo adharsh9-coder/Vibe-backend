@@ -38,7 +38,7 @@ flowchart TD
 | **Master Controller** | Runs closed-loop optimization cycles, tracks iteration state, and coordinates generation-to-reward handoffs. | Python |
 | **Text Generator** | Builds tone-conditioned prompts and enforces structured JSON ad copy (3 variants, 3 captions each). | LangChain, Groq API (Llama 3.1) |
 | **Visual Pipeline** | Retrieves brand-aligned reference styles via CLIP embeddings and runs img2img generation. | CLIP, ComfyUI, Stable Diffusion 1.5 |
-| **Engagement Integration** | Sends generated creatives to the standalone [Social Media Engagement Simulator API](<link-to-simulator-repo>) (`POST /simulate`) and ingests Graph API–shaped metrics. | FastAPI client / HTTP |
+| **Engagement Integration** | Sends generated creatives to the standalone [Social Media Engagement Simulator API](<https://github.com/adharsh9-coder/Social_Ai_Agent.git>) (`POST /simulate`) and ingests Graph API–shaped metrics. | FastAPI client / HTTP |
 | **RL Feedback & Tuning Loop** | Scores comments with RoBERTa/VADER, combines sentiment with likes and CTR into a scalar reward, and updates prompt parameters via PPO. | PyTorch / TensorFlow, RoBERTa, VADER, PPO |
 | **Persistence Layer** | Stores campaign runs, ad variants, engagement logs, and reward history. | Supabase (PostgreSQL) |
 
